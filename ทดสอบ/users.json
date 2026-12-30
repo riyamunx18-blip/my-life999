@@ -1,0 +1,27 @@
+﻿{
+    "dev":  {
+                "role":  "ADMIN",
+                "salt":  "jgJ5tsYVKxjIr+yjcIR78g==",
+                "hash":  "PeCMylIwMOSyAd1pI8u16dfkUI/gEEYs3l+2H2zs/hs="
+            },
+    "user1":  {
+                  "role":  "USER",
+                  "salt":  "vIzIxJ+oSJkRG6lEKCqNmw==",
+                  "hash":  "smTqO3ACayXk5rMQR6BcK55OGwr++ZvRyuuCIIZzWas="
+              },
+    "FRAME123":  {
+                     "role":  "USER",
+                     "salt":  "NQqyn2AHIrmulWgIEpVXhA==",
+                     "hash":  "zTh3+/yStmIYejWpFbcQQ7v7nJlo4lgQK/aV42xVFzk="
+                 },
+    "FRAME321":  {
+                     "role":  "USER",
+                     "salt":  "VPgIa0Us7Bkh2E7TZ+t8DA==",
+                     "hash":  "sviTwcj/o3eKcC+ZeuaGhQYofhT3/ZmATK+qQtJGc88="
+                 },
+    "FRAME1234":  {
+                      "role":  "USER",
+                      "salt":  "shzKwoQG0suqLxr9d3PHOQ==",
+                      "hash":  "3ZJRhIUpON7DzfxABAm1MJl6Mye43kiEaJdtGGmk7ME="
+                  }
+}
